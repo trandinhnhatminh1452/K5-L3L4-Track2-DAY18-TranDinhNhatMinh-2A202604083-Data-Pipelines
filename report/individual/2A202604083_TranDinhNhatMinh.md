@@ -5,8 +5,8 @@
 - Họ và tên: Trần Đinh Nhật Minh
 - MSSV: 2A202604083
 - Lớp: L3-4 Track2
-- Repo bài nộp: K5-L3L4-Track2-DAY18-TranDinhNhatMinh-2A202604083-Data-Pipelines
-- Commit được nộp: 
+- Repo bài nộp: [K5-L3L4-Track2-DAY18-TranDinhNhatMinh-2A202604083-Data-Pipelines](https://github.com/trandinhnhatminh1452/K5-L3L4-Track2-DAY18-TranDinhNhatMinh-2A202604083-Data-Pipelines.git)
+- Commit được nộp: 208e251
 - Python, hệ điều hành và phiên bản dependency thực tế: Python 3.13.5, Windows 11 (10.0.26300), pytest 8.4.2 (chạy trong `.venv`)
 
 ## 2. Tóm tắt cách làm
